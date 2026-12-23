@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Notebook &amp; Data-File Viewer for monday — How-To Guide</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a href="./index.html">How-To Guide</a>
+      <a href="./support.html">Support</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </nav>
+
+    <h1>Notebook &amp; Data-File Viewer for monday</h1>
+    <p>Preview attached Jupyter Notebooks (<code>.ipynb</code>), CSV/TSV tables, JSON, YAML, and XML files directly inside monday.com — <strong>100% client-side</strong> with zero external file uploads.</p>
+
+    <h2>Quick Start (2 Minutes)</h2>
+    <div class="card">
+      <ol>
+        <li><strong>Install the app</strong> from the monday.com Apps Marketplace onto your workspace.</li>
+        <li><strong>Add as a Board View</strong>: Open any board, click <strong>+ Add View → Apps → Notebook &amp; Data-File Viewer</strong> to browse every supported file attached across all items on the board.</li>
+        <li><strong>Or add as an Item View</strong>: Open any item, click <strong>+ Add View → Notebook &amp; Data-File Viewer</strong> to inspect files attached directly to that item.</li>
+        <li><strong>Attach files</strong>: Upload any <code>.ipynb</code>, <code>.csv</code>, <code>.tsv</code>, <code>.json</code>, <code>.yaml</code>, <code>.yml</code>, or <code>.xml</code> file to a Files column or item update, then click the file in the sidebar.</li>
+      </ol>
+    </div>
+
+    <h2>Supported Formats &amp; Features</h2>
+    <table>
+      <thead>
+        <tr><th>Format</th><th>Capabilities</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>.ipynb</code> (Jupyter)</td><td>Markdown cells, code cells with execution counts, stdout/stderr, ANSI-cleaned error tracebacks, inline PNG/JPEG plots, and strictly sanitized HTML tables.</td></tr>
+        <tr><td><code>.csv</code> / <code>.tsv</code></td><td>RFC-4180 parser with delimiter auto-detection (comma, tab, semicolon, pipe), column sorting, search filter, pagination, and filtered CSV export (Pro).</td></tr>
+        <tr><td><code>.json</code></td><td>Interactive collapsible tree viewer, key/value search, one-click JSONPath copy, and formatted source toggle.</td></tr>
+        <tr><td><code>.yaml</code> / <code>.yml</code></td><td>Structured collapsible tree view with search, path copy, and formatted YAML toggle.</td></tr>
+        <tr><td><code>.xml</code></td><td>XXE-safe structured tree viewer showing element attributes, CDATA, and XPath-style copy.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>Plans &amp; Limits</h2>
+    <ul>
+      <li><strong>Free Preview</strong>: Preview files up to 50 KB (first 25 CSV rows, first 12 notebook cells).</li>
+      <li><strong>Pro Plan</strong>: Full files up to 10 MB, unlimited notebook cells, full CSV/TSV search &amp; filtered CSV export, and all future format updates.</li>
+    </ul>
+
+    <h2>Privacy &amp; Security</h2>
+    <p>All file parsing and HTML sanitization runs strictly inside your browser. Your files are never sent to any external server. Supports monday.com Light, Dark, and Black themes automatically.</p>
+
+    <footer>Notebook &amp; Data-File Viewer for monday · <a href="./support.html">Need help?</a></footer>
+  </div>
+</body>
+</html>
